@@ -7,6 +7,9 @@ public class TesteLSP {
 		
 		Analista f2 = new Analista("Maria", 2000f, LocalTrabalho.RJ);
 		imprimir(f2);
+		
+		Vendedor f3 = new Vendedor("Maria", 2000f);
+		imprimir(f3);
 	}
 
 	private static void imprimir(Funcionario funcionario) {
