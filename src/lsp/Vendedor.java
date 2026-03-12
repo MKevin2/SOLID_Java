@@ -6,4 +6,9 @@ public class Vendedor extends Funcionario {
 		super(nome, salario, null);
 	}
 	
+	@Override
+	public LocalTrabalho getLocal( ) {
+		throw new UnsupportedOperationException();
+	}
+	
 }
